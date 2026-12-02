@@ -1,0 +1,270 @@
+.gh__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.gh__card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  min-inline-size: 0;
+}
+
+.gh__card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.5rem;
+}
+
+.gh__identity {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.gh__icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.625rem;
+  block-size: 2.625rem;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+}
+
+.gh__handle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.gh__sub {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-block-start: 0.125rem;
+}
+
+.gh__metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.875rem;
+}
+
+.gh__metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.gh__metric-icon {
+  color: var(--accent);
+  margin-block-end: 0.25rem;
+}
+
+.gh__metric-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.gh__metric-label {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.gh__languages {
+  margin-block-start: 1.5rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.gh__section-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-block-end: 0.75rem;
+}
+
+.gh__lang-bar {
+  display: flex;
+  gap: 3px;
+  block-size: 8px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  background-color: var(--bg-primary);
+  margin-block-end: 0.875rem;
+}
+
+.gh__lang-segment--0,
+.gh__lang-dot--0 {
+  background-color: #38bdf8;
+}
+.gh__lang-segment--1,
+.gh__lang-dot--1 {
+  background-color: #34d399;
+}
+.gh__lang-segment--2,
+.gh__lang-dot--2 {
+  background-color: #818cf8;
+}
+.gh__lang-segment--3,
+.gh__lang-dot--3 {
+  background-color: #fbbf24;
+}
+.gh__lang-segment--4,
+.gh__lang-dot--4 {
+  background-color: #94a3b8;
+}
+
+.gh__lang-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+}
+
+.gh__lang-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+}
+
+.gh__lang-dot {
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.gh__lang-name {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.gh__lang-pct {
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.gh__contrib-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.gh__pill {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.gh__calendar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.gh__calendar-scroll {
+  overflow-x: auto;
+  padding-block: 0.375rem;
+}
+
+.gh__calendar-grid {
+  display: inline-flex;
+  gap: 3px;
+  padding: 0.875rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.gh__calendar-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gh__day {
+  inline-size: 11px;
+  block-size: 11px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.gh__day--empty {
+  background-color: transparent;
+}
+
+.gh__calendar-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.gh__legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+}
+
+.gh__fallback {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.gh__fallback-text {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.gh__fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.gh__skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.875rem;
+}
+
+.gh__skeleton-box {
+  block-size: 92px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.gh__skeleton-calendar {
+  block-size: 140px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}

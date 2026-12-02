@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3451 >>
+stream
+BT /F2 18 Tf 50 755 Td (PULYALA AJAY KUMAR) Tj ET
+BT /F2 11 Tf 50 737 Td (Full-Stack Developer | Python Developer | React.js Developer) Tj ET
+BT /F1 9.5 Tf 50 722 Td (Hyderabad, India  |  7032633108  |  ajaytrpx@gmail.com) Tj ET
+BT /F1 9.5 Tf 50 709 Td (LinkedIn: linkedin.com/in/ajay-kumar-pulyala  |  GitHub: github.com/PulyalaAjay) Tj ET
+BT /F2 11.5 Tf 50 687 Td (SUMMARY) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 683 m 562 683 l S 0 0 0 RG
+BT /F1 9.5 Tf 50 669 Td (Artificial Intelligence and Machine Learning graduate with hands-on experience in Python, JavaScript,) Tj ET
+BT /F1 9.5 Tf 50 656 Td (React.js and web application development. Passionate about building practical applications, learning) Tj ET
+BT /F1 9.5 Tf 50 643 Td (emerging technologies and developing user-focused solutions.) Tj ET
+BT /F2 11.5 Tf 50 622 Td (EDUCATION) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 618 m 562 618 l S 0 0 0 RG
+BT /F2 10 Tf 50 604 Td (B.Tech - Artificial Intelligence and Machine Learning) Tj ET
+BT /F1 9.5 Tf 50 591 Td (Malla Reddy College of Engineering and Technology  |  2022 - 2026  |  CGPA: 8.09/10) Tj ET
+BT /F2 10 Tf 50 575 Td (Intermediate) Tj ET
+BT /F1 9.5 Tf 50 562 Td (Shivani Junior College E/M  |  2020 - 2022  |  Percentage: 92.9%) Tj ET
+BT /F2 11.5 Tf 50 541 Td (TECHNICAL SKILLS) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 537 m 562 537 l S 0 0 0 RG
+BT /F1 9.5 Tf 50 523 Td (Programming Languages: Python, JavaScript, SQL) Tj ET
+BT /F1 9.5 Tf 50 510 Td (Frontend Development: React.js, HTML5, CSS3) Tj ET
+BT /F1 9.5 Tf 50 497 Td (Backend Development: Python, FastAPI \(Learning\), REST APIs) Tj ET
+BT /F1 9.5 Tf 50 484 Td (Database: SQLite) Tj ET
+BT /F1 9.5 Tf 50 471 Td (Tools and Platforms: Git, GitHub, VS Code, Streamlit, Vercel) Tj ET
+BT /F2 11.5 Tf 50 450 Td (PROJECTS) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 446 m 562 446 l S 0 0 0 RG
+BT /F2 10 Tf 50 432 Td (Zomato - Tasty Kitchens \(React.js, JavaScript, HTML5, CSS3, Git, GitHub, Vercel\)) Tj ET
+BT /F1 9.5 Tf 50 419 Td (Responsive food discovery web application featuring reusable React components and interactive UI.) Tj ET
+BT /F1 9 Tf 50 407 Td (GitHub: github.com/PulyalaAjay/Zomato-Tasty-kitchens  |  Live: zomato-tasty-kitchens.vercel.app) Tj ET
+BT /F2 10 Tf 50 392 Td (Waste Classification System - Organic and Recyclable \(Python, Scikit-learn, TensorFlow, Streamlit, SMOTE\)) Tj ET
+BT /F1 9.5 Tf 50 379 Td (ML application classifying waste into organic/recyclable using SVM & Random Forest with SMOTE.) Tj ET
+BT /F1 9 Tf 50 367 Td (GitHub: github.com/PulyalaAjay/waste-classification-ml) Tj ET
+BT /F2 10 Tf 50 352 Td (Real-Time Driver Drowsiness Detection System \(Python, OpenCV, MediaPipe\)) Tj ET
+BT /F1 9.5 Tf 50 339 Td (Computer vision system monitoring facial landmarks & eye measurements with audio alert mechanism.) Tj ET
+BT /F1 9 Tf 50 327 Td (GitHub: github.com/PulyalaAjay/Real-Time-Drowsiness-Detection) Tj ET
+BT /F2 11.5 Tf 50 306 Td (CERTIFICATIONS) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 302 m 562 302 l S 0 0 0 RG
+BT /F1 9.5 Tf 50 288 Td (- AWS Cloud Foundations) Tj ET
+BT /F1 9.5 Tf 50 275 Td (- Salesforce Developer / Agentblazer Champion Program \(May 2025 - July 2025\)) Tj ET
+BT /F1 9.5 Tf 50 262 Td (- Cisco CCNA \(In Progress\)) Tj ET
+BT /F2 11.5 Tf 50 241 Td (ACHIEVEMENTS) Tj ET
+0.75 w 0.22 0.74 0.97 RG 50 237 m 562 237 l S 0 0 0 RG
+BT /F1 9.5 Tf 50 223 Td (- Smart India Hackathon 2024 Finalist) Tj ET
+BT /F1 9.5 Tf 50 210 Td (- HackerRank Python Challenges - Top 5%) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003754 00000 n 
+0000003824 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3899
+%%EOF

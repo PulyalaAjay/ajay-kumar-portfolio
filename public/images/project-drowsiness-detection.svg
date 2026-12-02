@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Real-Time Driver Drowsiness Detection System computer vision preview">
+  <defs>
+    <linearGradient id="dd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#dd-bg)" />
+
+  <!-- Main HUD Frame -->
+  <rect x="44" y="28" width="712" height="394" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <rect x="64" y="44" width="672" height="38" rx="8" fill="#0B1120" stroke="#1E293B" />
+  <circle cx="84" cy="63" r="5" fill="#34D399" />
+  <text x="98" y="67" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#F8FAFC">OPENCV + MEDIAPIPE // REAL-TIME MONITOR</text>
+  <rect x="606" y="52" width="114" height="22" rx="11" fill="#38BDF8" opacity="0.16" />
+  <text x="663" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#38BDF8">LIVE STREAM</text>
+
+  <!-- Left Vision Viewport -->
+  <rect x="64" y="96" width="388" height="306" rx="10" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.2" />
+
+  <!-- Corner brackets -->
+  <path d="M84 134 V116 H102 M432 134 V116 H414 M84 364 V382 H102 M432 364 V382 H414" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Stylized Facial Landmark Mesh -->
+  <ellipse cx="258" cy="244" rx="76" ry="96" fill="#111827" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" />
+  <!-- Mesh contour lines -->
+  <path d="M198 220 Q258 174 318 220 M198 272 Q258 318 318 272 M258 158 V324" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Left Eye landmarks -->
+  <path d="M210 226 Q226 214 242 226 Q226 238 210 226 Z" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.8" />
+  <circle cx="210" cy="226" r="2.5" fill="#F8FAFC" />
+  <circle cx="226" cy="218" r="2.5" fill="#38BDF8" />
+  <circle cx="242" cy="226" r="2.5" fill="#F8FAFC" />
+  <circle cx="226" cy="234" r="2.5" fill="#38BDF8" />
+
+  <!-- Right Eye landmarks -->
+  <path d="M274 226 Q290 214 306 226 Q290 238 274 226 Z" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.8" />
+  <circle cx="274" cy="226" r="2.5" fill="#F8FAFC" />
+  <circle cx="290" cy="218" r="2.5" fill="#38BDF8" />
+  <circle cx="306" cy="226" r="2.5" fill="#F8FAFC" />
+  <circle cx="290" cy="234" r="2.5" fill="#38BDF8" />
+
+  <!-- Nose & Mouth landmarks -->
+  <circle cx="258" cy="256" r="2.5" fill="#38BDF8" />
+  <path d="M234 292 Q258 304 282 292" fill="none" stroke="#94A3B8" stroke-width="1.5" />
+  <circle cx="234" cy="292" r="2.2" fill="#94A3B8" />
+  <circle cx="258" cy="298" r="2.2" fill="#94A3B8" />
+  <circle cx="282" cy="292" r="2.2" fill="#94A3B8" />
+
+  <text x="86" y="384" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#94A3B8">FACIAL LANDMARKS: TRACKED</text>
+
+  <!-- Right Telemetry Column -->
+  <!-- Eye Aspect Ratio Card -->
+  <rect x="468" y="96" width="268" height="148" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1" />
+  <text x="486" y="120" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">EYE MEASUREMENT SIGNAL</text>
+  <rect x="486" y="134" width="232" height="86" rx="7" fill="#111827" stroke="#1E293B" />
+  <!-- Threshold dashed line -->
+  <line x1="496" y1="194" x2="708" y2="194" stroke="#F87171" stroke-dasharray="4 4" stroke-width="1.2" opacity="0.8" />
+  <!-- Waveform -->
+  <polyline
+    points="496,158 524,156 544,162 562,155 586,160 602,202 620,204 636,160 664,155 688,162 708,158"
+    fill="none"
+    stroke="#38BDF8"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text x="496" y="213" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#F87171">THRESHOLD</text>
+
+  <!-- Alert Status Card -->
+  <rect x="468" y="260" width="268" height="142" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1" />
+  <text x="486" y="284" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">AUDIO ALERT MECHANISM</text>
+
+  <rect x="486" y="298" width="232" height="40" rx="8" fill="#34D399" opacity="0.12" stroke="#34D399" stroke-opacity="0.4" />
+  <circle cx="506" cy="318" r="5" fill="#34D399" />
+  <text x="520" y="322" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#34D399">Driver Attentive</text>
+
+  <rect x="486" y="348" width="232" height="38" rx="8" fill="#111827" stroke="#334155" />
+  <text x="502" y="371" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#94A3B8">Audio Siren Trigger: Armed</text>
+</svg>
