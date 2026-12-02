@@ -66,7 +66,10 @@ export function Skills() {
 
                     return (
                       <li key={`${category.id}-${skill.name}`} className="skill-card">
-                        <span className="skill-card__icon" aria-hidden="true">
+                        <span
+                          className={`skill-card__icon skill-card__icon--${skill.iconKey}`}
+                          aria-hidden="true"
+                        >
                           <Icon size={18} />
                         </span>
                         <div className="skill-card__info">

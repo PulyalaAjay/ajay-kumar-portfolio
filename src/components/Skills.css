@@ -81,10 +81,39 @@
   inline-size: 2rem;
   block-size: 2rem;
   border-radius: var(--radius-sm);
-  background-color: var(--accent-soft);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(15, 23, 42, 0.12));
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow:
+    0 5px 10px rgba(2, 6, 23, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
   color: var(--accent);
+  perspective: 300px;
   flex-shrink: 0;
 }
+
+.skill-card__icon svg {
+  filter: drop-shadow(2px 3px 2px rgba(2, 6, 23, 0.55));
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.skill-card:hover .skill-card__icon svg {
+  transform: translateY(-1px) rotateY(-12deg) scale(1.08);
+}
+
+.skill-card__icon--python { color: #3776ab; }
+.skill-card__icon--javascript { color: #f7df1e; background: linear-gradient(145deg, #343434, #171717); }
+.skill-card__icon--sql { color: #38bdf8; }
+.skill-card__icon--react { color: #61dafb; }
+.skill-card__icon--html5 { color: #e34f26; }
+.skill-card__icon--css3 { color: #1572b6; }
+.skill-card__icon--fastapi { color: #05998b; }
+.skill-card__icon--rest { color: #a78bfa; }
+.skill-card__icon--sqlite { color: #2496ed; }
+.skill-card__icon--git { color: #f05032; }
+.skill-card__icon--github { color: #f8fafc; }
+.skill-card__icon--vscode { color: #007acc; }
+.skill-card__icon--streamlit { color: #ff4b4b; }
+.skill-card__icon--vercel { color: #f8fafc; }
 
 .skill-card__info {
   display: flex;

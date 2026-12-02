@@ -22,6 +22,91 @@ html {
   }
 }
 
+.cursor-glow,
+.cursor-trail {
+  position: fixed;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+  z-index: 999;
+  will-change: transform;
+}
+
+.cursor-glow {
+  inline-size: 18rem;
+  block-size: 18rem;
+  margin: -9rem 0 0 -9rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.12), rgba(56, 189, 248, 0.04) 38%, transparent 68%);
+  opacity: 0;
+  transition: opacity 160ms ease;
+  mix-blend-mode: screen;
+}
+
+.cursor-trail {
+  inline-size: 5px;
+  block-size: 5px;
+  margin: -2.5px 0 0 -2.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+  opacity: 0.28;
+}
+
+.skill-card,
+.cert-card,
+.achievement-card,
+.project-card,
+.gh__card,
+.contact__info-card,
+.contact__form,
+.resume-banner,
+.repo-mini-card {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --pointer-x: 50%;
+  --pointer-y: 50%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    background-position var(--dur-base) var(--ease-out);
+  background-image: radial-gradient(
+    420px circle at var(--pointer-x) var(--pointer-y),
+    rgba(56, 189, 248, 0.09),
+    transparent 55%
+  );
+}
+
+.skill-card.pointer-active,
+.cert-card.pointer-active,
+.achievement-card.pointer-active,
+.project-card.pointer-active,
+.gh__card.pointer-active,
+.contact__info-card.pointer-active,
+.contact__form.pointer-active,
+.resume-banner.pointer-active,
+.repo-mini-card.pointer-active {
+  border-color: rgba(56, 189, 248, 0.48);
+  box-shadow:
+    0 20px 38px rgba(2, 6, 23, 0.5),
+    0 8px 24px rgba(56, 189, 248, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transform: perspective(900px) rotateX(var(--tilt-y)) rotateY(var(--tilt-x)) translateY(-4px);
+}
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .cursor-glow,
+  .cursor-trail {
+    display: none;
+  }
+
+  .pointer-active {
+    transform: none !important;
+  }
+}
+
 body {
   margin: 0;
   min-block-size: 100dvb;

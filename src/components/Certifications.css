@@ -33,11 +33,27 @@
   inline-size: 3rem;
   block-size: 3rem;
   border-radius: var(--radius-md);
-  background-color: var(--accent-soft);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(15, 23, 42, 0.2));
   border: 1px solid var(--accent-border);
+  box-shadow:
+    0 8px 14px rgba(2, 6, 23, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
   color: var(--accent);
   flex-shrink: 0;
 }
+
+.cert-card__icon svg {
+  filter: drop-shadow(2px 3px 2px rgba(2, 6, 23, 0.45));
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.cert-card:hover .cert-card__icon svg {
+  transform: translateY(-2px) rotateY(-10deg) scale(1.08);
+}
+
+.cert-card__icon--aws { color: #ff9900; }
+.cert-card__icon--salesforce { color: #00a1e0; }
+.cert-card__icon--cisco { color: #1ba0d7; }
 
 .cert-card__body {
   display: flex;

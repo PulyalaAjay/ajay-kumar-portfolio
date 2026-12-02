@@ -221,7 +221,7 @@ export function Contact() {
                 rel="noopener noreferrer"
                 className="btn btn--secondary contact__social-btn"
               >
-                <FaLinkedinIn size={16} aria-hidden="true" />
+                <FaLinkedinIn size={16} className="contact__brand-icon contact__brand-icon--linkedin" aria-hidden="true" />
                 LinkedIn
               </a>
               <a
@@ -230,7 +230,7 @@ export function Contact() {
                 rel="noopener noreferrer"
                 className="btn btn--secondary contact__social-btn"
               >
-                <FaGithub size={16} aria-hidden="true" />
+                <FaGithub size={16} className="contact__brand-icon contact__brand-icon--github" aria-hidden="true" />
                 GitHub
               </a>
             </div>

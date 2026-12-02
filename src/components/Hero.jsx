@@ -72,7 +72,7 @@ export function Hero() {
               className="btn btn--ghost"
               aria-label="GitHub profile (opens in a new tab)"
             >
-              <FaGithub size={17} aria-hidden="true" />
+              <FaGithub size={17} className="hero__brand-icon hero__brand-icon--github" aria-hidden="true" />
               GitHub
             </a>
             <a
@@ -82,7 +82,7 @@ export function Hero() {
               className="btn btn--ghost"
               aria-label="LinkedIn profile (opens in a new tab)"
             >
-              <FaLinkedinIn size={17} aria-hidden="true" />
+              <FaLinkedinIn size={17} className="hero__brand-icon hero__brand-icon--linkedin" aria-hidden="true" />
               LinkedIn
             </a>
             <a href="#contact" className="btn btn--ghost">

@@ -12,7 +12,7 @@ export function Footer() {
         <div className="footer__brand">
           <div className="footer__identity">
             <span className="footer__logo" aria-hidden="true">
-              A<span>K</span>
+              AK
             </span>
             <div>
               <p className="footer__name">{PERSONAL_INFO.name}</p>
@@ -45,7 +45,7 @@ export function Footer() {
             className="footer__social-link"
             aria-label="GitHub profile (opens in a new tab)"
           >
-            <FaGithub size={18} aria-hidden="true" />
+            <FaGithub size={18} className="footer__brand-icon footer__brand-icon--github" aria-hidden="true" />
           </a>
           <a
             href={PERSONAL_INFO.linkedin}
@@ -54,7 +54,7 @@ export function Footer() {
             className="footer__social-link"
             aria-label="LinkedIn profile (opens in a new tab)"
           >
-            <FaLinkedinIn size={18} aria-hidden="true" />
+            <FaLinkedinIn size={18} className="footer__brand-icon footer__brand-icon--linkedin" aria-hidden="true" />
           </a>
           <a
             href={`mailto:${PERSONAL_INFO.email}`}

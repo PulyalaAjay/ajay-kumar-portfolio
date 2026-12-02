@@ -12,7 +12,7 @@ export const PORTFOLIO_CONFIG = {
   resumeDownloadFilename: 'Pulyala_Ajay_Kumar_Resume.pdf',
 
   // Profile image path inside public/
-  profileImagePath: '/images/profile-photo.jpg',
+  profileImagePath: '/images/profile-photo.png',
 
   // Contact endpoint: defaults to the Vercel Serverless Function at /api/contact.
   // Can be overridden with VITE_CONTACT_ENDPOINT (e.g., Formspree URL) in .env / Vercel settings.

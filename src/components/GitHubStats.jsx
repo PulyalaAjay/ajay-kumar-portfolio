@@ -168,7 +168,7 @@ export function GitHubStats() {
           <div className="gh__card">
             <div className="gh__card-head">
               <div className="gh__identity">
-                <span className="gh__icon-wrap" aria-hidden="true">
+                <span className="gh__icon-wrap gh__icon-wrap--github" aria-hidden="true">
                   <FaGithub size={22} />
                 </span>
                 <div>

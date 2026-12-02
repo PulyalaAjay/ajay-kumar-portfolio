@@ -35,10 +35,22 @@
   inline-size: 3.125rem;
   block-size: 3.125rem;
   border-radius: var(--radius-md);
-  background-color: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent);
+  background: linear-gradient(145deg, #fde68a, #b45309);
+  border: 1px solid rgba(253, 230, 138, 0.55);
+  box-shadow:
+    0 9px 16px rgba(120, 53, 15, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.48);
+  color: #451a03;
   flex-shrink: 0;
+}
+
+.achievement-card__icon svg {
+  filter: drop-shadow(2px 3px 1px rgba(69, 26, 3, 0.38));
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.achievement-card:hover .achievement-card__icon svg {
+  transform: translateY(-2px) rotateY(-12deg) scale(1.08);
 }
 
 .achievement-card__content {

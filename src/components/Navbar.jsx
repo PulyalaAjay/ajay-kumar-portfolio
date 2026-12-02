@@ -37,7 +37,7 @@ export function Navbar({ activeSection }) {
           onClick={handleLinkClick}
         >
           <span className="navbar__logo" aria-hidden="true">
-            A<span>K</span>
+            AK
           </span>
           <span className="navbar__brand-text">{PERSONAL_INFO.shortName}</span>
         </a>

@@ -123,6 +123,18 @@ a.contact__item-value:hover {
   flex: 1 1 130px;
 }
 
+.contact__brand-icon {
+  filter: drop-shadow(1px 2px 1px rgba(2, 6, 23, 0.5));
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.contact__brand-icon--github { color: #f8fafc; }
+.contact__brand-icon--linkedin { color: #0a66c2; }
+
+.contact__social-btn:hover .contact__brand-icon {
+  transform: translateY(-1px) rotateY(-12deg) scale(1.12);
+}
+
 /* Form */
 .contact__form {
   display: flex;

@@ -112,6 +112,17 @@
   margin-block-end: 1rem;
 }
 
+.hero__brand-icon {
+  filter: drop-shadow(2px 3px 2px rgba(2, 6, 23, 0.55));
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.hero__brand-icon--github { color: #f8fafc; }
+.hero__brand-icon--linkedin { color: #0a66c2; }
+.hero__social-actions a:hover .hero__brand-icon {
+  transform: translateY(-1px) rotateY(-12deg) scale(1.12);
+}
+
 .hero__social-actions {
   display: flex;
   flex-wrap: wrap;
@@ -129,18 +140,50 @@
   aspect-ratio: 1 / 1;
   border-radius: var(--radius-full);
   padding: 0.5rem;
-  background-color: var(--bg-secondary);
+  background: linear-gradient(145deg, rgba(125, 211, 252, 0.38), var(--bg-secondary) 38%, #020617);
   border: 1px solid var(--accent-border);
-  box-shadow: var(--shadow-md), 0 0 48px rgba(56, 189, 248, 0.08);
+  box-shadow:
+    0 24px 48px rgba(2, 6, 23, 0.55),
+    0 10px 28px rgba(56, 189, 248, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+  transform-style: preserve-3d;
+}
+
+.hero__avatar-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0.5rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 12px 24px rgba(255, 255, 255, 0.04);
+  pointer-events: none;
+}
+
+.hero__avatar-frame:hover {
+  transform: perspective(800px) translateY(-6px) rotateY(-4deg);
+  box-shadow:
+    0 30px 58px rgba(2, 6, 23, 0.62),
+    0 14px 32px rgba(56, 189, 248, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
 }
 
 .hero__avatar {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 38%;
   border-radius: var(--radius-full);
   background-color: var(--bg-elevated);
+  filter: contrast(1.04) saturate(1.03);
+  transition: filter var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out);
+}
+
+.hero__avatar-frame:hover .hero__avatar {
+  transform: scale(1.018);
+  filter: contrast(1.07) saturate(1.06);
 }
 
 @media (max-width: 899px) {

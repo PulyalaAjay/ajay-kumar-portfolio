@@ -30,7 +30,10 @@ export function Certifications() {
             const Icon = CERT_ICONS[cert.iconKey] || Award;
             return (
               <article key={cert.id} className="cert-card">
-                <div className="cert-card__icon" aria-hidden="true">
+                <div
+                  className={`cert-card__icon cert-card__icon--${cert.iconKey}`}
+                  aria-hidden="true"
+                >
                   <Icon size={24} />
                 </div>
                 <div className="cert-card__body">

@@ -10,11 +10,13 @@ import { Projects } from './components/Projects';
 import { ResumeSection } from './components/ResumeSection';
 import { Skills } from './components/Skills';
 import { useActiveSection } from './hooks/useActiveSection';
+import { usePointerEffects } from './hooks/usePointerEffects';
 
 const TRACKED_SECTIONS = ['home', 'about', 'skills', 'projects', 'resume', 'contact'];
 
 export default function App() {
   const activeSection = useActiveSection(TRACKED_SECTIONS);
+  usePointerEffects();
 
   return (
     <>
