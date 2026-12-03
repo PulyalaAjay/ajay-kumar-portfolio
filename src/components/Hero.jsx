@@ -19,8 +19,6 @@ export function Hero() {
     return () => window.clearInterval(timer);
   }, []);
 
-  const viewResumeHref = PORTFOLIO_CONFIG.resumeDriveUrl || PORTFOLIO_CONFIG.resumePdfPath;
-
   return (
     <section id="home" className="hero section">
       <div className="container hero__grid">
@@ -46,7 +44,7 @@ export function Hero() {
 
           <div className="hero__resume-actions" aria-label="Resume actions">
             <a
-              href={viewResumeHref}
+              href={PORTFOLIO_CONFIG.resumePdfPath}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn--primary"

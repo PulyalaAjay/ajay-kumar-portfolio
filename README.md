@@ -29,7 +29,6 @@ npm run preview
 
 1. Push this directory to a GitHub repository and import it in [Vercel](https://vercel.com).
 2. Configure optional environment variables in **Vercel Project Settings -> Environment Variables**:
-   - `VITE_RESUME_DRIVE_URL`: Your Google Drive PDF view link (e.g. `https://drive.google.com/file/d/.../view`). When unset, **View Resume** opens the bundled PDF in a new tab.
    - `RESEND_API_KEY`: Server-side Resend API key for `api/contact.js` (never exposed to frontend code).
    - `VITE_CONTACT_ENDPOINT`: Optional alternative endpoint (e.g. a Formspree URL) if preferred over `/api/contact`.
-3. Replace `public/images/profile-photo.jpg` and `public/resume/Pulyala_Ajay_Kumar_Resume.pdf` with your final files whenever ready.
+3. Replace `public/images/profile-photo.jpg` and `public/resume/Pulyala_Ajay_Kumar_Resume.pdf` with your final files whenever ready. Both resume buttons use the bundled PDF, so update that file to change the viewed and downloaded resume.

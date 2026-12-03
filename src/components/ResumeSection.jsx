@@ -5,8 +5,6 @@ import './ResumeSection.css';
 
 export function ResumeSection() {
   const revealRef = useReveal();
-  const viewResumeHref = PORTFOLIO_CONFIG.resumeDriveUrl || PORTFOLIO_CONFIG.resumePdfPath;
-
   return (
     <section id="resume" className="section section--alt">
       <div className="container reveal" ref={revealRef}>
@@ -21,7 +19,7 @@ export function ResumeSection() {
 
           <div className="resume-banner__actions">
             <a
-              href={viewResumeHref}
+              href={PORTFOLIO_CONFIG.resumePdfPath}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn--primary"
@@ -42,9 +40,7 @@ export function ResumeSection() {
           <div className="resume-banner__note">
             <FileText size={15} aria-hidden="true" />
             <span>
-              {PORTFOLIO_CONFIG.resumeDriveUrl
-                ? 'Opens Google Drive PDF view in a new tab or downloads the PDF directly.'
-                : 'Opens PDF preview in a new tab or downloads directly. Google Drive URL is configurable via VITE_RESUME_DRIVE_URL.'}
+              Opens or downloads the same bundled PDF.
             </span>
           </div>
         </div>

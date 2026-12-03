@@ -3,11 +3,7 @@
  * and easy maintenance without touching component logic.
  */
 export const PORTFOLIO_CONFIG = {
-  // Set VITE_RESUME_DRIVE_URL in Vercel or .env when your Google Drive link is ready
-  // Example: "https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing"
-  resumeDriveUrl: import.meta.env.VITE_RESUME_DRIVE_URL || '',
-
-  // Local PDF path inside public/ used for Download Resume (and View fallback until Drive URL is set)
+  // Both View Resume and Download Resume use this same bundled PDF.
   resumePdfPath: '/resume/Pulyala_Ajay_Kumar_Resume.pdf',
   resumeDownloadFilename: 'Pulyala_Ajay_Kumar_Resume.pdf',
 
