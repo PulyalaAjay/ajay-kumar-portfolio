@@ -1,4 +1,4 @@
-import { Download, ExternalLink, FileText } from 'lucide-react';
+import { ExternalLink, FileText } from 'lucide-react';
 import { PORTFOLIO_CONFIG } from '../config/portfolioConfig';
 import { useReveal } from '../hooks/useReveal';
 import './ResumeSection.css';
@@ -29,18 +29,20 @@ export function ResumeSection() {
             </a>
             <a
               href={PORTFOLIO_CONFIG.resumePdfPath}
-              download={PORTFOLIO_CONFIG.resumeDownloadFilename}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn--secondary"
+              aria-label="Open resume PDF in a new tab"
             >
-              <Download size={17} aria-hidden="true" />
-              Download Resume
+              <ExternalLink size={17} aria-hidden="true" />
+              Open Resume PDF
             </a>
           </div>
 
           <div className="resume-banner__note">
             <FileText size={15} aria-hidden="true" />
             <span>
-              Opens or downloads the same bundled PDF.
+              Opens the same resume PDF in a new tab. Use the PDF viewer controls to save a copy.
             </span>
           </div>
         </div>

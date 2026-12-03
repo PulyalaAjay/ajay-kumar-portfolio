@@ -3,9 +3,8 @@
  * and easy maintenance without touching component logic.
  */
 export const PORTFOLIO_CONFIG = {
-  // Both View Resume and Download Resume use this same bundled PDF.
-  resumePdfPath: '/resume/Pulyala_Ajay_Kumar_Resume.pdf',
-  resumeDownloadFilename: 'Pulyala_Ajay_Kumar_Resume.pdf',
+  // Both resume buttons open this same bundled PDF.
+  resumePdfPath: '/resume/Ajaykumar_Resume_Main.pdf',
 
   // Profile image path inside public/
   profileImagePath: '/images/profile-photo.png',

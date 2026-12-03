@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Download, ExternalLink, Mail, MapPin } from 'lucide-react';
+import { ExternalLink, Mail, MapPin } from 'lucide-react';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 import { PORTFOLIO_CONFIG } from '../config/portfolioConfig';
 import { PERSONAL_INFO } from '../data/portfolioData';
@@ -54,11 +54,13 @@ export function Hero() {
             </a>
             <a
               href={PORTFOLIO_CONFIG.resumePdfPath}
-              download={PORTFOLIO_CONFIG.resumeDownloadFilename}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn--secondary"
+              aria-label="Open resume PDF in a new tab"
             >
-              <Download size={17} aria-hidden="true" />
-              Download Resume
+              <ExternalLink size={17} aria-hidden="true" />
+              Open Resume PDF
             </a>
           </div>
 

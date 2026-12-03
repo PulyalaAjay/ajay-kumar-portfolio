@@ -31,4 +31,4 @@ npm run preview
 2. Configure optional environment variables in **Vercel Project Settings -> Environment Variables**:
    - `RESEND_API_KEY`: Server-side Resend API key for `api/contact.js` (never exposed to frontend code).
    - `VITE_CONTACT_ENDPOINT`: Optional alternative endpoint (e.g. a Formspree URL) if preferred over `/api/contact`.
-3. Replace `public/images/profile-photo.jpg` and `public/resume/Pulyala_Ajay_Kumar_Resume.pdf` with your final files whenever ready. Both resume buttons use the bundled PDF, so update that file to change the viewed and downloaded resume.
+3. Replace `public/images/profile-photo.png` and `public/resume/Ajaykumar_Resume_Main.pdf` with your final files whenever ready. The resume buttons open this bundled PDF in a new tab; use the PDF viewer controls to save a copy.
