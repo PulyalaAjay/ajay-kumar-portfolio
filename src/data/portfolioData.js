@@ -40,7 +40,7 @@ export const EDUCATION_TIMELINE = [
   },
   {
     id: 'intermediate',
-    degree: 'Intermediate',
+    degree: 'Shivani Junior College E/M',
     institution: 'Shivani Junior College E/M',
     period: '2020–2022',
     scoreLabel: 'Percentage',
