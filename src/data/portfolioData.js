@@ -23,7 +23,7 @@ export const NAV_ITEMS = [
 ];
 
 export const ABOUT_PARAGRAPHS = [
-  'I am an Artificial Intelligence and Machine Learning undergraduate at Malla Reddy College of Engineering and Technology (2022–2026) based in Hyderabad, India, focused on building clean, responsive web applications and practical AI/ML tools.',
+  'A graduate in Artificial Intelligence and Machine Learning from Malla Reddy College of Engineering and Technology (2022–2026), based in Hyderabad, India, focused on building clean, responsive web applications and practical AI/ML tools.',
   'Through hands-on project development, I have built interactive frontend experiences with React.js, JavaScript, HTML5, and CSS3, as well as machine learning and computer vision systems in Python using Scikit-learn, TensorFlow, OpenCV, MediaPipe, and Streamlit.',
   'I am committed to continuous learning—currently expanding my backend engineering capabilities with FastAPI and REST APIs alongside deepening my networking fundamentals through Cisco CCNA.',
 ];
@@ -150,7 +150,7 @@ export const CERTIFICATIONS = [
     id: 'cisco-ccna',
     title: 'Cisco CCNA',
     issuer: 'Cisco',
-    status: 'In Progress',
+    status: 'Completed',
     iconKey: 'cisco',
   },
 ];
