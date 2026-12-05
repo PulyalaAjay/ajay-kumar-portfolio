@@ -237,7 +237,6 @@
   .reveal[data-reveal='visible'] .gh__card,
   .reveal[data-reveal='visible'] .cert-card,
   .reveal[data-reveal='visible'] .achievement-card,
-  .reveal[data-reveal='visible'] .resume-banner,
   .reveal[data-reveal='visible'] .contact__info-card,
   .reveal[data-reveal='visible'] .contact__form {
     animation: cardEnter 560ms var(--ease-out) both;

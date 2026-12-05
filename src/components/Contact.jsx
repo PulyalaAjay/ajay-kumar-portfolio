@@ -133,7 +133,7 @@ export function Contact() {
     } catch {
       setSubmitStatus({
         type: 'error',
-        text: `Network error while sending your message. Please email ${PERSONAL_INFO.email} directly.`,
+        text: 'Network error while sending your message. Please try again.',
       });
     } finally {
       setSubmitting(false);
@@ -373,11 +373,6 @@ export function Contact() {
                 )}
                 <div className="contact__status-body">
                   <span>{submitStatus.text}</span>
-                  {submitStatus.type === 'error' ? (
-                    <a href={`mailto:${PERSONAL_INFO.email}`} className="contact__status-link">
-                      Open email client ({PERSONAL_INFO.email})
-                    </a>
-                  ) : null}
                 </div>
               </div>
             ) : null}

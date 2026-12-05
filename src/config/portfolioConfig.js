@@ -9,9 +9,8 @@ export const PORTFOLIO_CONFIG = {
   // Profile image path inside public/
   profileImagePath: '/images/profile-photo.png',
 
-  // Contact endpoint: defaults to the Vercel Serverless Function at /api/contact.
-  // Can be overridden with VITE_CONTACT_ENDPOINT (e.g., Formspree URL) in .env / Vercel settings.
-  contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT || '/api/contact',
+  // Contact messages are sent through the portfolio's Vercel Serverless Function.
+  contactEndpoint: '/api/contact',
 
   // GitHub username for live stats & contribution calendar
   githubUsername: 'PulyalaAjay',

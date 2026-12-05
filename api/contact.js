@@ -50,8 +50,7 @@ export default async function handler(req, res) {
   const resendApiKey = process.env.RESEND_API_KEY;
   if (!resendApiKey) {
     return res.status(503).json({
-      error:
-        'Email delivery service is not configured on the server yet. Please email ajaytrpx@gmail.com directly.',
+      error: 'Email delivery is not configured on the server yet. Please try again later.',
     });
   }
 
@@ -76,14 +75,14 @@ export default async function handler(req, res) {
 
     if (!resendResponse.ok) {
       return res.status(502).json({
-        error: 'Failed to deliver message via email provider. Please try emailing ajaytrpx@gmail.com directly.',
+        error: 'Unable to deliver your message right now. Please try again later.',
       });
     }
 
     return res.status(200).json({ ok: true, message: 'Message sent successfully.' });
   } catch {
     return res.status(502).json({
-      error: 'Unable to reach email service right now. Please try emailing ajaytrpx@gmail.com directly.',
+      error: 'Unable to reach the email service right now. Please try again later.',
     });
   }
 }

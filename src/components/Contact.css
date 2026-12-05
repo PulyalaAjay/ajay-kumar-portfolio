@@ -258,10 +258,3 @@ a.contact__item-value:hover {
   flex-direction: column;
   gap: 0.375rem;
 }
-
-.contact__status-link {
-  color: var(--text-primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 500;
-}

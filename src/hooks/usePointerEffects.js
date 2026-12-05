@@ -25,7 +25,7 @@ export function usePointerEffects() {
       glow.style.opacity = '1';
 
       const surface = event.target.closest(
-        '.skill-card, .cert-card, .achievement-card, .project-card, .gh__card, .contact__info-card, .contact__form, .resume-banner, .repo-mini-card'
+        '.skill-card, .cert-card, .achievement-card, .project-card, .gh__card, .contact__info-card, .contact__form, .repo-mini-card'
       );
       document.querySelectorAll('.pointer-active').forEach((element) => {
         if (element !== surface) element.classList.remove('pointer-active');
